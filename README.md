@@ -19,7 +19,7 @@ This project represents the beginning of my journey into web development. I'm le
 
 ## 👨‍💻 Author
 
-Created by Chukwuemeka.
+Created by Emmanuella Onuchukwu.
 
 ## 🚀 My Journey
 
